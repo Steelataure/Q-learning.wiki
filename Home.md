@@ -2,7 +2,7 @@
 # GameOfSteel 
 
 ## Installation
-* Télécharger le fichier .rar [ici](https://github.com/Steelataure/Platformer/releases) sur la version la plus récente
+* Télécharger le fichier .rar dans release sur la version la plus récente
 * Extraire le fichier .rar sur votre ordinateur
 
 ## Description du projet
@@ -15,11 +15,12 @@ L'environnement dispose de :
 -bonus (2)
 -champ possible à parcourir (0)
 
-Lorsque l'IA passe par les malus, l'IA "meurt" instantanément et reviens au point de départ et perd des points.
-Lorsque l'IA passe par les les bonus (2), ce sont des checkpoints, l'IA gagne des points, insitant l'IA a passer par là.
+Lorsque l'IA passe par les malus, l'IA "meurt" instantanément et revient au point de départ et perd des points.
+Lorsque l'IA passe par les bonus (2), ce sont des checkpoints, l'IA gagne des points, incitant l'IA à passer par là.
 L'IA peut également passer par les 0 (le vide).
 
-L'IA s'entraîne s'entraine x fois et finis par trouver l'optimisation du chemin qu'est celle-ci :
+L'IA s'entraîne s'entraine x fois et finit par trouver l'optimisation du chemin qu'est celle-ci :
+
 ![Alt Text](https://media.giphy.com/media/U5OwFeVLKMnwJry9E1/giphy.gif)
 
 
